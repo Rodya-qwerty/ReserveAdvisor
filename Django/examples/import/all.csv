@@ -1,0 +1,13 @@
+material;stock;request_id;priority;quantity
+CORD;6;;;
+ONT;6;;;
+ADAPTER;4;;;
+ADAPTER;;R104;3;2
+CORD;;R102;2;4
+ONT;;R102;2;4
+ADAPTER;;R102;2;1
+CORD;;R103;1;2
+ONT;;R103;1;1
+ADAPTER;;R103;1;1
+CORD;;R101;2;2
+ONT;;R101;2;3

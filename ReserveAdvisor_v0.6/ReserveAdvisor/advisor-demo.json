@@ -1,0 +1,8 @@
+{
+  "stock": {"CORD": 0, "ONT": 2, "ADAPTER": 1},
+  "requests": [
+    {"id": "R201", "priority": 1, "items": {"CORD": 5, "ONT": 1}},
+    {"id": "R202", "priority": 2, "items": {"CORD": 1, "ADAPTER": 1}},
+    {"id": "R203", "priority": 3, "items": {"ONT": 1}}
+  ]
+}

@@ -1,0 +1,43 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:/Users/Mi/Videos/Записи экрана/Запись экрана 2026-12-06 095433.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp41isom
+    creation_time   : 2026-12-06T06:45:15.000000Z
+  Duration: 00:09:04.30, start: 0.000000, bitrate: 24878 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(progressive), 3070x1918 [SAR 1:1 DAR 1535:959], 24683 kb/s, 30 fps, 30 tbr, 30k tbn (default)
+      Metadata:
+        creation_time   : 2026-12-06T06:45:15.000000Z
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : AVC Coding
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 191 kb/s (default)
+      Metadata:
+        creation_time   : 2026-12-06T06:45:15.000000Z
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+[Parsed_volumedetect_1 @ 000001ce979bb340] n_samples: 0
+Stream mapping:
+  Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, wav, to '.verification/source-edit/speech.wav':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp41isom
+    ISFT            : Lavf61.7.100
+  Stream #0:0(und): Audio: pcm_s16le ([1][0][0][0] / 0x0001), 16000 Hz, mono, s16, 256 kb/s (default)
+      Metadata:
+        creation_time   : 2026-12-06T06:45:15.000000Z
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.100 pcm_s16le
+[silencedetect @ 000001ce9961e880] silence_start: 0
+size=   11520KiB time=00:06:12.38 bitrate= 253.4kbits/s speed= 718x    
+[silencedetect @ 000001ce9961e880] silence_end: 544.285104 | silence_duration: 544.285104
+[Parsed_volumedetect_1 @ 000001ce9961ecc0] n_samples: 52250624
+[Parsed_volumedetect_1 @ 000001ce9961ecc0] mean_volume: -91.0 dB
+[Parsed_volumedetect_1 @ 000001ce9961ecc0] max_volume: -91.0 dB
+[Parsed_volumedetect_1 @ 000001ce9961ecc0] histogram_91db: 52250624
+[out#0/wav @ 000001ce97a7eb80] video:0KiB audio:17009KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000448%
+size=   17009KiB time=00:09:04.28 bitrate= 256.0kbits/s speed= 734x    

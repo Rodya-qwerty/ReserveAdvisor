@@ -1,0 +1,30 @@
+
+    def test_limits(self):
+        data=dict(stock={str(i):500 for i in range(100)},requests=[
+            dict(id=str(i),priority=1,items={str(j):1 for j in range(20)}) for i in range(500)])
+        self.assertEqual(self.post("import",data=data).status_code,200)
+        self.assertEqual(self.client.get("/api/export").json()["free_stock"]["0"],0)
+
+    def test_locked_kit(self):
+        self.assertEqual(self.post("warehouse",id="R101",step="pick").status_code,200)
+        self.assertEqual(self.client.post("/api/reservations/cancel",dict(version=2,id="R101"),content_type="application/json").status_code,422)
+
+    def test_whole_kit(self):
+        data=dict(stock={"A":1,"B":0},requests=[
+            dict(id="a",priority=1,items={"A":1,"B":1}),dict(id="b",priority=2,items={"A":1})])
+        result=self.post("import",data=data).json()["state"]
+        self.assertEqual(result["requests"][0]["deficit"],{"A":1,"B":1})
+        self.assertEqual(result["requests"][1]["status"],"reserved")
+
+    def test_csrf(self):
+        from django.test import Client
+        browser=Client(enforce_csrf_checks=True)
+        browser.get("/")
+        result=browser.post("/api/import",dict(version=1,data=example("demo")),
+                            content_type="application/json",HTTP_X_CSRFTOKEN=browser.cookies["csrftoken"].value)
+        self.assertEqual(result.status_code,200)
+
+    def test_duplicate(self):
+        data=example("demo")
+        data["requests"].append(data["requests"][0])
+        self.assertEqual(self.post("import",data=data).status_code,422)

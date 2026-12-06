@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0913">
+  <title>ReserveAdvisor · Пульт выездов</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="neon.css">
+  <link rel="stylesheet" href="motion.css?v=121">
+</head>
+<body>
+  <section id="connect" class="gate">
+    <div class="gate-card">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">R<span>+</span></span><strong>Reserve<span>Advisor</span></strong></div>
+      <h1 id="gateTitle">Подключаем рабочее пространство</h1>
+      <p id="gateMessage" class="muted" role="status"></p>
+      <form id="loginForm" hidden>
+        <label>Логин <input id="loginName" autocomplete="username" required></label>
+        <label>Пароль <input id="loginPassword" type="password" autocomplete="current-password" required></label>
+        <button class="primary" type="submit">Войти</button>
+      </form>
+      <button id="retryConnection" class="secondary" hidden>Подключиться снова</button>
+    </div>
+  </section>
+
+  <div id="workspace" class="layout" hidden>
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">R<span>+</span></span><strong>Reserve<span>Advisor</span><small>Пульт готовности выездов</small></strong></div>
+      <nav aria-label="Разделы">
+        <button class="nav active" data-tab="overview"><span class="nav-icon" aria-hidden="true">▦</span> Обзор</button>
+        <button class="nav" data-tab="requests"><span class="nav-icon" aria-hidden="true">☷</span> Заявки</button>
+        <button class="nav" data-tab="stock"><span class="nav-icon" aria-hidden="true">▤</span> Склад</button>
+        <button class="nav" data-tab="advisor"><span class="nav-icon" aria-hidden="true">✧</span> Советник</button>
+        <button class="nav ai-nav" data-tab="assistant"><span class="nav-icon" aria-hidden="true">✦</span> AI-ассистент</button>
+        <button class="nav" data-tab="forecast"><span class="nav-icon">↗</span> Прогноз</button><button class="nav" data-tab="audit"><span class="nav-icon" aria-hidden="true">◷</span> Журнал</button>
+      </nav>
+      <div class="sidebar-footer"><div class="user"><span aria-hidden="true" class="avatar" id="avatar">О</span><div><b id="displayUser"></b><small id="displayRole"></small></div></div><button id="logout" class="secondary compact" hidden>Выйти</button></div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div><h1 id="heading">Пульт выездов</h1><p class="muted" id="subtitle">Контроль обеспеченности монтажных заявок</p></div>
+        <div class="actions"><button id="refresh" class="secondary"><span aria-hidden="true">⟳</span> Обновить</button><button id="export" class="secondary" disabled><span aria-hidden="true">↓</span> JSON</button><button id="pickFile" class="primary" type="button"><span aria-hidden="true">＋</span> Загрузить набор</button><input id="file" type="file" multiple accept=".json,.csv,.txt,application/json,text/csv,text/plain" hidden></div>
+      </header>
+      <div id="notice" role="status" aria-live="polite" hidden></div>
+      <div class="sourcebar"><span class="source-label"><span class="dot" aria-hidden="true"></span><span id="sourceStatus">Связь с сервером</span></span><strong id="filename"></strong><span id="sourceinfo"></span><small id="revision"></small><button id="serverUpdate" class="quiet compact" hidden>Есть обновление →</button><button id="demo" class="quiet compact" hidden>Загрузить демо</button></div>
+
+      <div id="overview" class="page">
+        <section class="hero" aria-labelledby="heroTitle">
+          <div class="hero-content"><div id="heroLabel" class="hero-label"></div><h2 id="heroTitle"></h2><p id="heroSubtitle"></p><div class="hero-actions"><button class="hero-button" data-tab="assistant">✦ Спросить ассистента <span aria-hidden="true">→</span></button><button class="secondary hero-queue" data-goto="requests" data-pending="true">К списку заявок</button></div></div>
+          <span class="hero-clock" id="boardClock" aria-label="Локальное время"></span>
+        </section>
+        <section id="metrics" class="metrics" aria-label="Показатели"></section>
+        <div class="signal-grid">
+          <section class="panel signal"><div class="panelhead"><div><h2>Выезды по времени</h2><p>Готовность по срокам подготовки</p></div><div id="chartRange" class="segmented" aria-label="Горизонт графика"><button class="selected" type="button" data-hours="8" aria-pressed="true">8 ч</button><button type="button" data-hours="24" aria-pressed="false">24 ч</button></div></div><div id="departureChart"></div></section>
+          <section class="panel signal deficits"><div class="panelhead"><div><h2>Дефицит материалов</h2><p>Что докомплектовать для ожидающих заявок</p></div></div><div id="deficitChart"></div></section>
+        </div>
+        <div class="operations-grid">
+          <section class="panel risk-panel"><div class="panelhead"><div><h2>Готовность к выезду</h2><p>Заявки по ближайшему сроку подготовки</p></div><div class="panel-actions"><span id="riskSummary" class="tag"></span><button class="quiet compact" data-risk-order data-goto="requests">Вся очередь →</button></div></div><div id="riskList"></div></section>
+          <section class="panel activity-panel"><div class="panelhead"><div><h2>Активность</h2><p>Последние действия в рабочем пространстве</p></div><button class="quiet compact" data-goto="audit">Журнал <span aria-hidden="true">→</span></button></div><div id="activity"></div></section>
+        </div>
+        <div class="overviewgrid">
+          <section class="panel"><div class="panelhead"><div><h2>Обеспеченность</h2><p>Доля активных заявок с полным резервом</p></div></div><div id="coverage"></div></section>
+          <section class="panel advisor-card"><div class="panelhead"><div><h2>Пополнение</h2><p>Суммарная потребность ожидающих заявок</p></div><span class="feature-icon" aria-hidden="true">✧</span></div><div id="quickadvice"></div><button class="secondary" data-goto="advisor">Открыть советник <span aria-hidden="true">→</span></button></section>
+        </div>
+        <section class="panel" id="recent"></section>
+      <section class="panel history-panel"><div class="panelhead"><div><span class="eyebrow">ДАННЫЕ ДЛЯ ПРОГНОЗА</span><h2>Динамика расхода</h2><p id="scope"></p></div><div class="panel-actions"><a class="text-link" id="historyCsv" href="/api/materials.csv" download>CSV ↓</a><button class="secondary compact" data-goto="forecast">Открыть прогноз ↗</button></div></div><div id="daily"></div><div class="sample-strip"><div><strong>Больше истории — нагляднее прогноз</strong><p>Учебный набор: 120 дней, 8 материалов, 960 значений расхода и 480 будущих заявок. Загрузка заменит текущий набор.</p></div><button class="secondary" data-load-synthetic>Загрузить пример</button></div></section></div>
+
+      <div class="page" id="forecast" hidden>
+        <section class="forecast-intro panel"><div><span class="eyebrow"><span class="live-dot" aria-hidden="true"></span> АНАЛИТИКА ПОТРЕБНОСТИ</span><h2>От истории расхода<br>к плану на завтра<span class="accent">.</span></h2><p>Оцените будущий спрос и подготовьте материалы заранее.</p></div><div class="dataset-card"><span id="datasetBadge" class="tag">Данные текущего набора</span><strong id="datasetTitle">История для прогноза</strong><p id="datasetInfo">Добавьте историю расхода или загрузите учебный пример.</p><div class="panel-actions"><button class="primary" data-load-synthetic>Загрузить 120 дней ↗</button><a class="text-link" href="/api/sample.json" download>JSON ↓</a></div><small>Пример содержит вымышленные данные. Загрузка заменит текущий набор.</small></div></section>
+        <section class="panel forecast-panel">
+          <div class="forecast-toolbar"><label>Материал<select id="sku" aria-label="Материал для прогноза"></select></label><fieldset><legend>На сколько дней вперёд</legend><div id="forecastHorizon" class="segmented"><button type="button" data-days="3" aria-pressed="false">3 дня</button><button type="button" class="selected" data-days="7" aria-pressed="true">7 дней</button><button type="button" data-days="14" aria-pressed="false">14 дней</button><button type="button" data-days="30" aria-pressed="false">30 дней</button></div></fieldset><label>История на графике<select id="historyWindow"><option value="30">30 дней</option><option value="60">60 дней</option><option value="0">Весь период</option></select></label><span id="forecastStatus" role="status" aria-live="polite"></span></div>
+          <div id="forecastMetrics" class="forecast-metrics"></div>
+          <div class="panelhead chart-heading"><div><h2 id="chartTitle">Расход и прогноз</h2><p id="chartSubtitle"></p></div><div class="xy-legend"><span><i class="actual-key"></i>История</span><span><i class="forecast-key"></i>Прогноз</span><span><i class="interval-key"></i>Диапазон</span></div></div>
+          <div id="curve" class="xy-scroll" aria-busy="true"></div><div id="chartReadout" class="chart-readout" role="status">Наведите на точку графика или выберите её клавишей Tab.</div>
+        </section>
+        <div class="forecast-bottom"><section class="panel"><div class="panelhead"><div><span class="eyebrow">ПЛАН ПО ДНЯМ</span><h2>Подготовка материалов</h2><p>Потребность учитывает прогноз и уже известные заявки.</p></div><button id="forecastCsv" class="secondary compact" disabled>Скачать CSV ↓</button></div><div id="forecastTable"></div></section><aside class="panel forecast-insight"><span class="eyebrow">РЕКОМЕНДАЦИЯ</span><div id="forecastAdvice"></div><p id="forecastMethod"></p><small>Диапазон оценивает разброс модели. Новые крупные заказы и изменения поставок могут повлиять на результат.</small></aside></div>
+      </div>
+      <div id="requests" class="page" hidden>
+        <section class="panel"><div class="panelhead"><div><h2>Монтажные заявки</h2><p>Порядок определяется приоритетом и идентификатором</p></div><div class="panel-actions"><span id="matchCount" class="tag"></span><button id="newRequest" class="primary" hidden>＋ Новая заявка</button></div></div>
+          <div class="filters"><input id="search" type="search" placeholder="Номер или бригада" aria-label="Номер заявки или бригада"><select id="status" aria-label="Статус заявки"><option value="all">Все статусы</option><option value="active">В работе</option><option value="reserved">В резерве</option><option value="waiting">Ожидает материалов</option><option value="picked">Собрана</option><option value="issued">Выдана</option><option value="returned">Возвращена</option><option value="cancelled">Отменена</option></select><select id="material" aria-label="Материал"><option value="all">Все материалы</option></select><select id="priority" aria-label="Приоритет заявки"><option value="all">Все приоритеты</option><option value="1">Приоритет 1</option><option value="2">Приоритет 2</option><option value="3">Приоритет 3</option></select><select id="requestOrder" aria-label="Сортировка заявок"><option value="priority">По приоритету</option><option value="due">По сроку подготовки</option></select><button id="resetFilters" class="quiet">Сбросить</button></div>
+          <div id="requesttable"></div>
+        </section>
+      </div>
+
+      <div id="stock" class="page" hidden>
+        <section class="panel"><div class="panelhead"><div><h2>Остатки материалов</h2><p>Свободный остаток и объём действующих резервов по загруженному набору</p></div></div><div id="stocktable"></div></section>
+      </div>
+
+      <div id="advisor" class="page" hidden>
+        <div class="overviewgrid"><section class="panel"><div class="panelhead"><div><h2>Узкие места</h2><p>Ожидающие заявки с дефицитом позиции</p></div></div><div id="blockers"></div></section><section class="panel"><div class="panelhead"><div><h2>План пополнения</h2><p>Сценарии с учётом действующих резервов</p></div></div><div id="plans"></div></section></div>
+        <section class="panel"><div class="panelhead"><div><h2>Симулятор пополнения</h2><p>Рассчитывает прогноз на копии данных</p></div><button id="resetSim" class="secondary">Сбросить</button></div><div class="overviewgrid"><div id="siminputs"></div><div id="simresult" class="simresult" aria-live="polite"></div></div></section>
+        <section class="panel" id="supply"><div class="panelhead"><div><h2>Закупка или перемещение</h2><p>Сравните источники поставки полного комплекта к сроку выезда</p></div></div>
+          <form id="supplyform" novalidate><div class="filters supplyfilters"><label>Ожидающая заявка<select id="supplyRequest"></select></label><label id="manualDue">До выезда, ч<input id="supplyDue" type="text" inputmode="numeric" placeholder="Например, 8"></label></div><div id="supplyTimeHint" class="schedule-note" hidden></div><div id="supplyInputs" class="overviewgrid supply-grid"></div><button id="compareSupply" class="primary" type="submit">Сравнить источники</button></form><div id="supplyResult" aria-live="polite"></div>
+        </section>
+      </div>
+
+      <div id="assistant" class="page" hidden>
+        <section class="panel ai-intro"><span class="ai-sigil" aria-hidden="true">✦</span><div><h2>Что нужно узнать о смене?</h2><p>Проверьте сроки, разберите дефицит или смоделируйте закупки.</p></div><span id="aiMode" class="tag" role="status">Подключение</span></section>
+        <div class="ai-layout">
+          <section class="panel ai-controls"><h2>Сценарии</h2>
+            <div class="ai-presets" id="aiPresets">
+              <button data-intent="shift" aria-pressed="false">С чего начать смену</button><button data-intent="trace" aria-pressed="false">Куда ушёл материал</button>
+              <button data-intent="budget" aria-pressed="false">План в рамках бюджета</button><button data-intent="draft" aria-pressed="false">Черновик заявки</button>
+              <button data-intent="handoff" aria-pressed="false">Сводка смены</button><button data-intent="audit" aria-pressed="false">Проверить файл</button>
+              <button data-intent="whatif" aria-pressed="false">Что если перенести</button><button data-intent="explain" aria-pressed="false">Объяснить рекомендацию</button>
+            </div>
+            <form id="aiForm">
+              <div id="aiFields"></div>
+              <label class="ai-question">Вопрос <textarea id="aiQuestion" maxlength="1000" rows="3" placeholder="Например, почему R102 ждёт комплект?"></textarea></label>
+              <div class="ai-submit"><button class="primary" id="aiSubmit" type="submit">Отправить <span aria-hidden="true">→</span></button><button class="quiet" type="button" id="aiReset">Очистить</button></div>
+            </form>
+          </section>
+          <section class="panel ai-answer" aria-label="Диалог с ассистентом"><div class="panelhead"><h2>Диалог</h2><span id="aiRevision" class="tag"></span></div><div id="aiMessages" class="ai-messages" role="log" aria-live="polite"><div class="ai-empty"><span aria-hidden="true">✦</span><p>Задайте вопрос или выберите сценарий.</p></div></div></section>
+        </div>
+      </div>
+
+      <div id="audit" class="page" hidden><section class="panel"><div class="panelhead"><div><h2>История операций</h2><p>Последние 40 операций рабочего пространства</p></div></div><div id="history"></div></section></div>
+      <footer>ReserveAdvisor v0.6 <span>Резервы рассчитаны по загруженному снимку склада</span></footer>
+    </main>
+  </div>
+
+  <dialog id="importPreview" aria-labelledby="importTitle">
+    <span class="eyebrow">ПРОВЕРКА ПЕРЕД ЗАГРУЗКОЙ</span>
+    <h2 id="importTitle">Что прочитано из файлов</h2>
+    <div id="importSummary"></div><div id="importSources"></div>
+    <p class="schedule-note">После подтверждения этот набор заменит текущий склад и очередь заявок.</p>
+    <div class="modalactions"><button class="secondary" id="importBack">Назад</button><button class="primary" id="importApply">Применить набор</button></div>
+  </dialog>
+  <dialog id="modal" aria-labelledby="modalTitle"><div id="modalbody"></div><p id="modalMessage" role="status" hidden></p><div class="modalactions"><button id="closeModal" class="secondary">Закрыть</button><button id="confirmCancel" class="danger" hidden>Подтвердить отмену</button></div></dialog>
+  <dialog id="editor" aria-labelledby="editorTitle">
+    <form id="requestEditor" novalidate>
+      <div class="panelhead"><div><h2 id="editorTitle">Новая заявка</h2><p>Заполните комплект и срок выезда</p></div><button id="closeEditor" class="secondary compact" type="button" aria-label="Закрыть редактор">×</button></div>
+      <div class="editor-grid">
+        <label>Номер заявки<input id="requestId" maxlength="60" required></label>
+        <label>Бригада или выезд<input id="requestName" maxlength="100" placeholder="Например, Бригада 02 · Восток"></label>
+        <label>Приоритет<select id="requestPriority"><option value="1">1 · высокий</option><option value="2" selected>2 · обычный</option><option value="3">3 · низкий</option></select></label>
+        <label>Дата и время выезда<input id="departureAt" type="datetime-local"></label>
+        <label>Сборка, мин<input id="prepMinutes" type="number" min="0" max="1440" step="1" value="30"></label>
+        <label>Шаблон<select id="requestTemplate"><option value="">Выбрать комплект</option></select></label>
+      </div>
+      <div class="editor-kit"><div class="line"><h3>Материалы</h3><button id="addItem" class="secondary compact" type="button">＋ Позиция</button></div><div id="itemFields"></div></div>
+      <p id="draftPreview" class="schedule-note" aria-live="polite"></p>
+      <p id="editorMessage" role="status" hidden></p>
+      <div class="modalactions"><button class="primary" id="saveRequest" type="submit">Сохранить заявку</button></div>
+    </form>
+  </dialog>
+  <script src="core.js"></script><script src="dispatch.js"></script><script src="demo.js"></script><script src="supply.js"></script><script src="charts.js"></script><script src="analytics.js?v=121"></script><script src="app.js?v=121"></script><script src="assistant-ui.js"></script>
+</body>
+</html>

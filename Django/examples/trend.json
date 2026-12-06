@@ -1,0 +1,79 @@
+{
+  "stock": {
+    "CORD": 43,
+    "ONT": 29,
+    "ADAPTER": 22
+  },
+  "requests": [
+    {
+      "id": "D1",
+      "priority": 1,
+      "departureAt": "2026-12-01T10:00:00Z",
+      "items": {
+        "CORD": 3,
+        "ONT": 7,
+        "ADAPTER": 3
+      }
+    },
+    {
+      "id": "D2",
+      "priority": 1,
+      "departureAt": "2026-12-02T10:00:00Z",
+      "items": {
+        "CORD": 4,
+        "ONT": 6,
+        "ADAPTER": 4
+      }
+    },
+    {
+      "id": "D3",
+      "priority": 1,
+      "departureAt": "2026-12-03T10:00:00Z",
+      "items": {
+        "CORD": 5,
+        "ONT": 5,
+        "ADAPTER": 2
+      }
+    },
+    {
+      "id": "D4",
+      "priority": 1,
+      "departureAt": "2026-12-04T10:00:00Z",
+      "items": {
+        "CORD": 6,
+        "ONT": 4,
+        "ADAPTER": 3
+      }
+    },
+    {
+      "id": "D5",
+      "priority": 1,
+      "departureAt": "2026-12-05T10:00:00Z",
+      "items": {
+        "CORD": 7,
+        "ONT": 3,
+        "ADAPTER": 4
+      }
+    },
+    {
+      "id": "D6",
+      "priority": 1,
+      "departureAt": "2026-12-06T10:00:00Z",
+      "items": {
+        "CORD": 8,
+        "ONT": 2,
+        "ADAPTER": 2
+      }
+    },
+    {
+      "id": "D7",
+      "priority": 1,
+      "departureAt": "2026-12-07T10:00:00Z",
+      "items": {
+        "CORD": 9,
+        "ONT": 1,
+        "ADAPTER": 3
+      }
+    }
+  ]
+}

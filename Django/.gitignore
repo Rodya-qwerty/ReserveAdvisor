@@ -1,0 +1,10 @@
+# Локальная среда и данные конкретной смены
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.log
+

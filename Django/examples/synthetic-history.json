@@ -1,0 +1,1807 @@
+{
+  "dataset": {
+    "name": "Учебный склад · 120 дней",
+    "synthetic": true,
+    "description": "Полностью вымышленные данные за 08.08–05.12.2026: рост расхода, недельная сезонность и случайные колебания. 6 материалов, 36 будущих заявок. Генератор random.Random(42)."
+  },
+  "stock": {
+    "CORD": 125,
+    "ONT": 78,
+    "ADAPTER": 92,
+    "PATCH": 60,
+    "SPLITTER": 32,
+    "SFP": 27
+  },
+  "history": [
+    {
+      "date": "2026-08-08",
+      "units": {
+        "CORD": 15,
+        "ONT": 9,
+        "ADAPTER": 11,
+        "PATCH": 14,
+        "SPLITTER": 5,
+        "SFP": 2
+      }
+    },
+    {
+      "date": "2026-08-09",
+      "units": {
+        "CORD": 11,
+        "ONT": 6,
+        "ADAPTER": 8,
+        "PATCH": 9,
+        "SPLITTER": 4,
+        "SFP": 5
+      }
+    },
+    {
+      "date": "2026-08-10",
+      "units": {
+        "CORD": 29,
+        "ONT": 17,
+        "ADAPTER": 20,
+        "PATCH": 22,
+        "SPLITTER": 11,
+        "SFP": 10
+      }
+    },
+    {
+      "date": "2026-08-11",
+      "units": {
+        "CORD": 27,
+        "ONT": 16,
+        "ADAPTER": 22,
+        "PATCH": 21,
+        "SPLITTER": 9,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-08-12",
+      "units": {
+        "CORD": 31,
+        "ONT": 17,
+        "ADAPTER": 23,
+        "PATCH": 25,
+        "SPLITTER": 12,
+        "SFP": 6
+      }
+    },
+    {
+      "date": "2026-08-13",
+      "units": {
+        "CORD": 30,
+        "ONT": 15,
+        "ADAPTER": 18,
+        "PATCH": 23,
+        "SPLITTER": 9,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-08-14",
+      "units": {
+        "CORD": 27,
+        "ONT": 14,
+        "ADAPTER": 21,
+        "PATCH": 20,
+        "SPLITTER": 9,
+        "SFP": 7
+      }
+    },
+    {
+      "date": "2026-08-15",
+      "units": {
+        "CORD": 16,
+        "ONT": 11,
+        "ADAPTER": 13,
+        "PATCH": 14,
+        "SPLITTER": 7,
+        "SFP": 5
+      }
+    },
+    {
+      "date": "2026-08-16",
+      "units": {
+        "CORD": 10,
+        "ONT": 6,
+        "ADAPTER": 8,
+        "PATCH": 10,
+        "SPLITTER": 4,
+        "SFP": 7
+      }
+    },
+    {
+      "date": "2026-08-17",
+      "units": {
+        "CORD": 28,
+        "ONT": 16,
+        "ADAPTER": 23,
+        "PATCH": 26,
+        "SPLITTER": 11,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-08-18",
+      "units": {
+        "CORD": 30,
+        "ONT": 17,
+        "ADAPTER": 19,
+        "PATCH": 22,
+        "SPLITTER": 12,
+        "SFP": 5
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "units": {
+        "CORD": 30,
+        "ONT": 19,
+        "ADAPTER": 23,
+        "PATCH": 26,
+        "SPLITTER": 12,
+        "SFP": 12
+      }
+    },
+    {
+      "date": "2026-08-20",
+      "units": {
+        "CORD": 30,
+        "ONT": 17,
+        "ADAPTER": 21,
+        "PATCH": 23,
+        "SPLITTER": 12,
+        "SFP": 7
+      }
+    },
+    {
+      "date": "2026-08-21",
+      "units": {
+        "CORD": 27,
+        "ONT": 18,
+        "ADAPTER": 19,
+        "PATCH": 22,
+        "SPLITTER": 7,
+        "SFP": 6
+      }
+    },
+    {
+      "date": "2026-08-22",
+      "units": {
+        "CORD": 15,
+        "ONT": 10,
+        "ADAPTER": 14,
+        "PATCH": 13,
+        "SPLITTER": 6,
+        "SFP": 5
+      }
+    },
+    {
+      "date": "2026-08-23",
+      "units": {
+        "CORD": 13,
+        "ONT": 8,
+        "ADAPTER": 9,
+        "PATCH": 8,
+        "SPLITTER": 5,
+        "SFP": 4
+      }
+    },
+    {
+      "date": "2026-08-24",
+      "units": {
+        "CORD": 32,
+        "ONT": 18,
+        "ADAPTER": 26,
+        "PATCH": 24,
+        "SPLITTER": 13,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-08-25",
+      "units": {
+        "CORD": 28,
+        "ONT": 16,
+        "ADAPTER": 22,
+        "PATCH": 26,
+        "SPLITTER": 11,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-08-26",
+      "units": {
+        "CORD": 27,
+        "ONT": 20,
+        "ADAPTER": 25,
+        "PATCH": 24,
+        "SPLITTER": 10,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-08-27",
+      "units": {
+        "CORD": 33,
+        "ONT": 16,
+        "ADAPTER": 22,
+        "PATCH": 27,
+        "SPLITTER": 10,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-08-28",
+      "units": {
+        "CORD": 28,
+        "ONT": 15,
+        "ADAPTER": 22,
+        "PATCH": 21,
+        "SPLITTER": 11,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-08-29",
+      "units": {
+        "CORD": 20,
+        "ONT": 10,
+        "ADAPTER": 15,
+        "PATCH": 11,
+        "SPLITTER": 6,
+        "SFP": 5
+      }
+    },
+    {
+      "date": "2026-08-30",
+      "units": {
+        "CORD": 15,
+        "ONT": 4,
+        "ADAPTER": 11,
+        "PATCH": 10,
+        "SPLITTER": 7,
+        "SFP": 4
+      }
+    },
+    {
+      "date": "2026-08-31",
+      "units": {
+        "CORD": 31,
+        "ONT": 18,
+        "ADAPTER": 21,
+        "PATCH": 25,
+        "SPLITTER": 10,
+        "SFP": 12
+      }
+    },
+    {
+      "date": "2026-09-01",
+      "units": {
+        "CORD": 29,
+        "ONT": 18,
+        "ADAPTER": 20,
+        "PATCH": 23,
+        "SPLITTER": 11,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-09-02",
+      "units": {
+        "CORD": 35,
+        "ONT": 19,
+        "ADAPTER": 23,
+        "PATCH": 26,
+        "SPLITTER": 12,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-09-03",
+      "units": {
+        "CORD": 30,
+        "ONT": 21,
+        "ADAPTER": 24,
+        "PATCH": 26,
+        "SPLITTER": 13,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-09-04",
+      "units": {
+        "CORD": 29,
+        "ONT": 21,
+        "ADAPTER": 22,
+        "PATCH": 22,
+        "SPLITTER": 10,
+        "SFP": 10
+      }
+    },
+    {
+      "date": "2026-09-05",
+      "units": {
+        "CORD": 17,
+        "ONT": 11,
+        "ADAPTER": 15,
+        "PATCH": 13,
+        "SPLITTER": 3,
+        "SFP": 5
+      }
+    },
+    {
+      "date": "2026-09-06",
+      "units": {
+        "CORD": 12,
+        "ONT": 6,
+        "ADAPTER": 11,
+        "PATCH": 11,
+        "SPLITTER": 3,
+        "SFP": 4
+      }
+    },
+    {
+      "date": "2026-09-07",
+      "units": {
+        "CORD": 31,
+        "ONT": 17,
+        "ADAPTER": 25,
+        "PATCH": 25,
+        "SPLITTER": 10,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-09-08",
+      "units": {
+        "CORD": 31,
+        "ONT": 17,
+        "ADAPTER": 24,
+        "PATCH": 26,
+        "SPLITTER": 9,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-09-09",
+      "units": {
+        "CORD": 33,
+        "ONT": 23,
+        "ADAPTER": 22,
+        "PATCH": 27,
+        "SPLITTER": 11,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-09-10",
+      "units": {
+        "CORD": 35,
+        "ONT": 19,
+        "ADAPTER": 28,
+        "PATCH": 24,
+        "SPLITTER": 12,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "units": {
+        "CORD": 28,
+        "ONT": 18,
+        "ADAPTER": 22,
+        "PATCH": 24,
+        "SPLITTER": 7,
+        "SFP": 11
+      }
+    },
+    {
+      "date": "2026-09-12",
+      "units": {
+        "CORD": 17,
+        "ONT": 13,
+        "ADAPTER": 12,
+        "PATCH": 14,
+        "SPLITTER": 11,
+        "SFP": 3
+      }
+    },
+    {
+      "date": "2026-09-13",
+      "units": {
+        "CORD": 10,
+        "ONT": 7,
+        "ADAPTER": 10,
+        "PATCH": 11,
+        "SPLITTER": 6,
+        "SFP": 3
+      }
+    },
+    {
+      "date": "2026-09-14",
+      "units": {
+        "CORD": 30,
+        "ONT": 19,
+        "ADAPTER": 27,
+        "PATCH": 26,
+        "SPLITTER": 8,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-09-15",
+      "units": {
+        "CORD": 34,
+        "ONT": 22,
+        "ADAPTER": 25,
+        "PATCH": 25,
+        "SPLITTER": 9,
+        "SFP": 7
+      }
+    },
+    {
+      "date": "2026-09-16",
+      "units": {
+        "CORD": 34,
+        "ONT": 21,
+        "ADAPTER": 27,
+        "PATCH": 26,
+        "SPLITTER": 10,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-09-17",
+      "units": {
+        "CORD": 31,
+        "ONT": 21,
+        "ADAPTER": 21,
+        "PATCH": 25,
+        "SPLITTER": 12,
+        "SFP": 11
+      }
+    },
+    {
+      "date": "2026-09-18",
+      "units": {
+        "CORD": 31,
+        "ONT": 20,
+        "ADAPTER": 22,
+        "PATCH": 22,
+        "SPLITTER": 9,
+        "SFP": 10
+      }
+    },
+    {
+      "date": "2026-09-19",
+      "units": {
+        "CORD": 20,
+        "ONT": 12,
+        "ADAPTER": 19,
+        "PATCH": 14,
+        "SPLITTER": 7,
+        "SFP": 5
+      }
+    },
+    {
+      "date": "2026-09-20",
+      "units": {
+        "CORD": 12,
+        "ONT": 11,
+        "ADAPTER": 12,
+        "PATCH": 8,
+        "SPLITTER": 4,
+        "SFP": 4
+      }
+    },
+    {
+      "date": "2026-09-21",
+      "units": {
+        "CORD": 35,
+        "ONT": 18,
+        "ADAPTER": 22,
+        "PATCH": 23,
+        "SPLITTER": 11,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-09-22",
+      "units": {
+        "CORD": 33,
+        "ONT": 18,
+        "ADAPTER": 22,
+        "PATCH": 22,
+        "SPLITTER": 11,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-09-23",
+      "units": {
+        "CORD": 36,
+        "ONT": 22,
+        "ADAPTER": 26,
+        "PATCH": 29,
+        "SPLITTER": 12,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-09-24",
+      "units": {
+        "CORD": 33,
+        "ONT": 19,
+        "ADAPTER": 22,
+        "PATCH": 26,
+        "SPLITTER": 12,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-09-25",
+      "units": {
+        "CORD": 30,
+        "ONT": 19,
+        "ADAPTER": 26,
+        "PATCH": 24,
+        "SPLITTER": 10,
+        "SFP": 7
+      }
+    },
+    {
+      "date": "2026-09-26",
+      "units": {
+        "CORD": 18,
+        "ONT": 9,
+        "ADAPTER": 14,
+        "PATCH": 14,
+        "SPLITTER": 9,
+        "SFP": 6
+      }
+    },
+    {
+      "date": "2026-09-27",
+      "units": {
+        "CORD": 15,
+        "ONT": 7,
+        "ADAPTER": 11,
+        "PATCH": 8,
+        "SPLITTER": 5,
+        "SFP": 4
+      }
+    },
+    {
+      "date": "2026-09-28",
+      "units": {
+        "CORD": 33,
+        "ONT": 24,
+        "ADAPTER": 27,
+        "PATCH": 23,
+        "SPLITTER": 12,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-09-29",
+      "units": {
+        "CORD": 33,
+        "ONT": 21,
+        "ADAPTER": 26,
+        "PATCH": 22,
+        "SPLITTER": 9,
+        "SFP": 10
+      }
+    },
+    {
+      "date": "2026-09-30",
+      "units": {
+        "CORD": 38,
+        "ONT": 24,
+        "ADAPTER": 30,
+        "PATCH": 24,
+        "SPLITTER": 13,
+        "SFP": 6
+      }
+    },
+    {
+      "date": "2026-10-01",
+      "units": {
+        "CORD": 37,
+        "ONT": 21,
+        "ADAPTER": 24,
+        "PATCH": 29,
+        "SPLITTER": 13,
+        "SFP": 6
+      }
+    },
+    {
+      "date": "2026-10-02",
+      "units": {
+        "CORD": 32,
+        "ONT": 18,
+        "ADAPTER": 24,
+        "PATCH": 23,
+        "SPLITTER": 13,
+        "SFP": 6
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "units": {
+        "CORD": 20,
+        "ONT": 14,
+        "ADAPTER": 13,
+        "PATCH": 15,
+        "SPLITTER": 7,
+        "SFP": 4
+      }
+    },
+    {
+      "date": "2026-10-04",
+      "units": {
+        "CORD": 14,
+        "ONT": 8,
+        "ADAPTER": 9,
+        "PATCH": 13,
+        "SPLITTER": 6,
+        "SFP": 3
+      }
+    },
+    {
+      "date": "2026-10-05",
+      "units": {
+        "CORD": 34,
+        "ONT": 20,
+        "ADAPTER": 28,
+        "PATCH": 26,
+        "SPLITTER": 12,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-10-06",
+      "units": {
+        "CORD": 35,
+        "ONT": 20,
+        "ADAPTER": 27,
+        "PATCH": 25,
+        "SPLITTER": 13,
+        "SFP": 10
+      }
+    },
+    {
+      "date": "2026-10-07",
+      "units": {
+        "CORD": 36,
+        "ONT": 21,
+        "ADAPTER": 26,
+        "PATCH": 26,
+        "SPLITTER": 11,
+        "SFP": 11
+      }
+    },
+    {
+      "date": "2026-10-08",
+      "units": {
+        "CORD": 35,
+        "ONT": 24,
+        "ADAPTER": 30,
+        "PATCH": 27,
+        "SPLITTER": 9,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-10-09",
+      "units": {
+        "CORD": 33,
+        "ONT": 17,
+        "ADAPTER": 24,
+        "PATCH": 25,
+        "SPLITTER": 10,
+        "SFP": 7
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "units": {
+        "CORD": 18,
+        "ONT": 15,
+        "ADAPTER": 14,
+        "PATCH": 13,
+        "SPLITTER": 6,
+        "SFP": 7
+      }
+    },
+    {
+      "date": "2026-10-11",
+      "units": {
+        "CORD": 13,
+        "ONT": 9,
+        "ADAPTER": 12,
+        "PATCH": 11,
+        "SPLITTER": 7,
+        "SFP": 3
+      }
+    },
+    {
+      "date": "2026-10-12",
+      "units": {
+        "CORD": 38,
+        "ONT": 20,
+        "ADAPTER": 26,
+        "PATCH": 29,
+        "SPLITTER": 13,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-10-13",
+      "units": {
+        "CORD": 33,
+        "ONT": 22,
+        "ADAPTER": 25,
+        "PATCH": 24,
+        "SPLITTER": 10,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "units": {
+        "CORD": 34,
+        "ONT": 23,
+        "ADAPTER": 29,
+        "PATCH": 27,
+        "SPLITTER": 14,
+        "SFP": 11
+      }
+    },
+    {
+      "date": "2026-10-15",
+      "units": {
+        "CORD": 35,
+        "ONT": 21,
+        "ADAPTER": 28,
+        "PATCH": 25,
+        "SPLITTER": 11,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-10-16",
+      "units": {
+        "CORD": 34,
+        "ONT": 20,
+        "ADAPTER": 25,
+        "PATCH": 27,
+        "SPLITTER": 11,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "units": {
+        "CORD": 18,
+        "ONT": 13,
+        "ADAPTER": 16,
+        "PATCH": 17,
+        "SPLITTER": 5,
+        "SFP": 5
+      }
+    },
+    {
+      "date": "2026-10-18",
+      "units": {
+        "CORD": 14,
+        "ONT": 8,
+        "ADAPTER": 11,
+        "PATCH": 8,
+        "SPLITTER": 6,
+        "SFP": 5
+      }
+    },
+    {
+      "date": "2026-10-19",
+      "units": {
+        "CORD": 39,
+        "ONT": 26,
+        "ADAPTER": 27,
+        "PATCH": 27,
+        "SPLITTER": 12,
+        "SFP": 13
+      }
+    },
+    {
+      "date": "2026-10-20",
+      "units": {
+        "CORD": 33,
+        "ONT": 22,
+        "ADAPTER": 24,
+        "PATCH": 22,
+        "SPLITTER": 8,
+        "SFP": 7
+      }
+    },
+    {
+      "date": "2026-10-21",
+      "units": {
+        "CORD": 40,
+        "ONT": 22,
+        "ADAPTER": 29,
+        "PATCH": 26,
+        "SPLITTER": 14,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-10-22",
+      "units": {
+        "CORD": 39,
+        "ONT": 21,
+        "ADAPTER": 27,
+        "PATCH": 27,
+        "SPLITTER": 12,
+        "SFP": 12
+      }
+    },
+    {
+      "date": "2026-10-23",
+      "units": {
+        "CORD": 35,
+        "ONT": 19,
+        "ADAPTER": 25,
+        "PATCH": 24,
+        "SPLITTER": 12,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "units": {
+        "CORD": 20,
+        "ONT": 14,
+        "ADAPTER": 15,
+        "PATCH": 15,
+        "SPLITTER": 7,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-10-25",
+      "units": {
+        "CORD": 14,
+        "ONT": 8,
+        "ADAPTER": 9,
+        "PATCH": 12,
+        "SPLITTER": 4,
+        "SFP": 4
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "units": {
+        "CORD": 35,
+        "ONT": 24,
+        "ADAPTER": 26,
+        "PATCH": 26,
+        "SPLITTER": 14,
+        "SFP": 7
+      }
+    },
+    {
+      "date": "2026-10-27",
+      "units": {
+        "CORD": 36,
+        "ONT": 22,
+        "ADAPTER": 26,
+        "PATCH": 29,
+        "SPLITTER": 14,
+        "SFP": 6
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "units": {
+        "CORD": 37,
+        "ONT": 25,
+        "ADAPTER": 27,
+        "PATCH": 28,
+        "SPLITTER": 13,
+        "SFP": 11
+      }
+    },
+    {
+      "date": "2026-10-29",
+      "units": {
+        "CORD": 38,
+        "ONT": 23,
+        "ADAPTER": 27,
+        "PATCH": 30,
+        "SPLITTER": 12,
+        "SFP": 10
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "units": {
+        "CORD": 34,
+        "ONT": 21,
+        "ADAPTER": 26,
+        "PATCH": 25,
+        "SPLITTER": 10,
+        "SFP": 10
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "units": {
+        "CORD": 23,
+        "ONT": 13,
+        "ADAPTER": 17,
+        "PATCH": 16,
+        "SPLITTER": 8,
+        "SFP": 6
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "units": {
+        "CORD": 15,
+        "ONT": 10,
+        "ADAPTER": 11,
+        "PATCH": 9,
+        "SPLITTER": 5,
+        "SFP": 1
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "units": {
+        "CORD": 39,
+        "ONT": 24,
+        "ADAPTER": 31,
+        "PATCH": 28,
+        "SPLITTER": 14,
+        "SFP": 10
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "units": {
+        "CORD": 36,
+        "ONT": 20,
+        "ADAPTER": 26,
+        "PATCH": 25,
+        "SPLITTER": 13,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "units": {
+        "CORD": 41,
+        "ONT": 24,
+        "ADAPTER": 32,
+        "PATCH": 31,
+        "SPLITTER": 12,
+        "SFP": 10
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "units": {
+        "CORD": 38,
+        "ONT": 21,
+        "ADAPTER": 30,
+        "PATCH": 30,
+        "SPLITTER": 13,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "units": {
+        "CORD": 38,
+        "ONT": 18,
+        "ADAPTER": 27,
+        "PATCH": 26,
+        "SPLITTER": 11,
+        "SFP": 11
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "units": {
+        "CORD": 23,
+        "ONT": 12,
+        "ADAPTER": 16,
+        "PATCH": 15,
+        "SPLITTER": 6,
+        "SFP": 3
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "units": {
+        "CORD": 17,
+        "ONT": 11,
+        "ADAPTER": 13,
+        "PATCH": 9,
+        "SPLITTER": 8,
+        "SFP": 7
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "units": {
+        "CORD": 40,
+        "ONT": 22,
+        "ADAPTER": 28,
+        "PATCH": 29,
+        "SPLITTER": 11,
+        "SFP": 10
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "units": {
+        "CORD": 40,
+        "ONT": 20,
+        "ADAPTER": 32,
+        "PATCH": 30,
+        "SPLITTER": 10,
+        "SFP": 7
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "units": {
+        "CORD": 41,
+        "ONT": 23,
+        "ADAPTER": 30,
+        "PATCH": 25,
+        "SPLITTER": 13,
+        "SFP": 13
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "units": {
+        "CORD": 38,
+        "ONT": 23,
+        "ADAPTER": 27,
+        "PATCH": 29,
+        "SPLITTER": 12,
+        "SFP": 13
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "units": {
+        "CORD": 37,
+        "ONT": 21,
+        "ADAPTER": 28,
+        "PATCH": 25,
+        "SPLITTER": 10,
+        "SFP": 10
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "units": {
+        "CORD": 22,
+        "ONT": 13,
+        "ADAPTER": 17,
+        "PATCH": 15,
+        "SPLITTER": 8,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "units": {
+        "CORD": 14,
+        "ONT": 12,
+        "ADAPTER": 11,
+        "PATCH": 10,
+        "SPLITTER": 9,
+        "SFP": 4
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "units": {
+        "CORD": 43,
+        "ONT": 25,
+        "ADAPTER": 28,
+        "PATCH": 29,
+        "SPLITTER": 12,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "units": {
+        "CORD": 36,
+        "ONT": 23,
+        "ADAPTER": 30,
+        "PATCH": 28,
+        "SPLITTER": 12,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "units": {
+        "CORD": 40,
+        "ONT": 24,
+        "ADAPTER": 30,
+        "PATCH": 29,
+        "SPLITTER": 13,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "units": {
+        "CORD": 40,
+        "ONT": 23,
+        "ADAPTER": 31,
+        "PATCH": 30,
+        "SPLITTER": 13,
+        "SFP": 11
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "units": {
+        "CORD": 35,
+        "ONT": 22,
+        "ADAPTER": 29,
+        "PATCH": 27,
+        "SPLITTER": 9,
+        "SFP": 10
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "units": {
+        "CORD": 24,
+        "ONT": 13,
+        "ADAPTER": 17,
+        "PATCH": 16,
+        "SPLITTER": 7,
+        "SFP": 7
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "units": {
+        "CORD": 16,
+        "ONT": 10,
+        "ADAPTER": 11,
+        "PATCH": 11,
+        "SPLITTER": 7,
+        "SFP": 4
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "units": {
+        "CORD": 41,
+        "ONT": 24,
+        "ADAPTER": 32,
+        "PATCH": 28,
+        "SPLITTER": 15,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "units": {
+        "CORD": 38,
+        "ONT": 24,
+        "ADAPTER": 30,
+        "PATCH": 28,
+        "SPLITTER": 14,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "units": {
+        "CORD": 44,
+        "ONT": 24,
+        "ADAPTER": 34,
+        "PATCH": 31,
+        "SPLITTER": 14,
+        "SFP": 11
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "units": {
+        "CORD": 40,
+        "ONT": 24,
+        "ADAPTER": 32,
+        "PATCH": 29,
+        "SPLITTER": 13,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "units": {
+        "CORD": 39,
+        "ONT": 22,
+        "ADAPTER": 27,
+        "PATCH": 27,
+        "SPLITTER": 9,
+        "SFP": 11
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "units": {
+        "CORD": 24,
+        "ONT": 14,
+        "ADAPTER": 15,
+        "PATCH": 14,
+        "SPLITTER": 7,
+        "SFP": 2
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "units": {
+        "CORD": 16,
+        "ONT": 11,
+        "ADAPTER": 12,
+        "PATCH": 10,
+        "SPLITTER": 5,
+        "SFP": 5
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "units": {
+        "CORD": 44,
+        "ONT": 25,
+        "ADAPTER": 30,
+        "PATCH": 29,
+        "SPLITTER": 14,
+        "SFP": 13
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "units": {
+        "CORD": 40,
+        "ONT": 23,
+        "ADAPTER": 29,
+        "PATCH": 25,
+        "SPLITTER": 13,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "units": {
+        "CORD": 42,
+        "ONT": 23,
+        "ADAPTER": 31,
+        "PATCH": 31,
+        "SPLITTER": 12,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "units": {
+        "CORD": 43,
+        "ONT": 25,
+        "ADAPTER": 32,
+        "PATCH": 31,
+        "SPLITTER": 13,
+        "SFP": 8
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "units": {
+        "CORD": 39,
+        "ONT": 24,
+        "ADAPTER": 28,
+        "PATCH": 25,
+        "SPLITTER": 14,
+        "SFP": 9
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "units": {
+        "CORD": 23,
+        "ONT": 14,
+        "ADAPTER": 19,
+        "PATCH": 16,
+        "SPLITTER": 7,
+        "SFP": 7
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "SYN-001",
+      "title": "Бригада 01 · участок 1",
+      "priority": 1,
+      "departureAt": "2026-12-06T08:00:00Z",
+      "prepMinutes": 30,
+      "items": {
+        "CORD": 3,
+        "ONT": 2,
+        "ADAPTER": 2,
+        "PATCH": 3
+      }
+    },
+    {
+      "id": "SYN-002",
+      "title": "Бригада 02 · участок 2",
+      "priority": 2,
+      "departureAt": "2026-12-06T09:00:00Z",
+      "prepMinutes": 45,
+      "items": {
+        "CORD": 7,
+        "ONT": 2,
+        "ADAPTER": 3,
+        "SPLITTER": 4
+      }
+    },
+    {
+      "id": "SYN-003",
+      "title": "Бригада 03 · участок 3",
+      "priority": 3,
+      "departureAt": "2026-12-06T10:00:00Z",
+      "prepMinutes": 60,
+      "items": {
+        "CORD": 7,
+        "ONT": 4,
+        "ADAPTER": 5,
+        "SFP": 3
+      }
+    },
+    {
+      "id": "SYN-004",
+      "title": "Бригада 04 · участок 4",
+      "priority": 1,
+      "departureAt": "2026-12-06T11:00:00Z",
+      "prepMinutes": 30,
+      "items": {
+        "CORD": 4,
+        "ONT": 4,
+        "ADAPTER": 5,
+        "PATCH": 4
+      }
+    },
+    {
+      "id": "SYN-005",
+      "title": "Бригада 05 · участок 1",
+      "priority": 2,
+      "departureAt": "2026-12-06T12:00:00Z",
+      "prepMinutes": 45,
+      "items": {
+        "CORD": 3,
+        "ONT": 3,
+        "ADAPTER": 4,
+        "SPLITTER": 4
+      }
+    },
+    {
+      "id": "SYN-006",
+      "title": "Бригада 06 · участок 2",
+      "priority": 3,
+      "departureAt": "2026-12-06T13:00:00Z",
+      "prepMinutes": 60,
+      "items": {
+        "CORD": 5,
+        "ONT": 3,
+        "ADAPTER": 2,
+        "SFP": 2
+      }
+    },
+    {
+      "id": "SYN-007",
+      "title": "Бригада 01 · участок 3",
+      "priority": 1,
+      "departureAt": "2026-12-07T08:00:00Z",
+      "prepMinutes": 30,
+      "items": {
+        "CORD": 5,
+        "ONT": 3,
+        "ADAPTER": 5,
+        "PATCH": 3
+      }
+    },
+    {
+      "id": "SYN-008",
+      "title": "Бригада 02 · участок 4",
+      "priority": 2,
+      "departureAt": "2026-12-07T09:00:00Z",
+      "prepMinutes": 45,
+      "items": {
+        "CORD": 6,
+        "ONT": 4,
+        "ADAPTER": 2,
+        "SPLITTER": 4
+      }
+    },
+    {
+      "id": "SYN-009",
+      "title": "Бригада 03 · участок 1",
+      "priority": 3,
+      "departureAt": "2026-12-07T10:00:00Z",
+      "prepMinutes": 60,
+      "items": {
+        "CORD": 3,
+        "ONT": 3,
+        "ADAPTER": 4,
+        "SFP": 3
+      }
+    },
+    {
+      "id": "SYN-010",
+      "title": "Бригада 04 · участок 2",
+      "priority": 1,
+      "departureAt": "2026-12-07T11:00:00Z",
+      "prepMinutes": 30,
+      "items": {
+        "CORD": 3,
+        "ONT": 3,
+        "ADAPTER": 2,
+        "PATCH": 4
+      }
+    },
+    {
+      "id": "SYN-011",
+      "title": "Бригада 05 · участок 3",
+      "priority": 2,
+      "departureAt": "2026-12-07T12:00:00Z",
+      "prepMinutes": 45,
+      "items": {
+        "CORD": 6,
+        "ONT": 2,
+        "ADAPTER": 3,
+        "SPLITTER": 3
+      }
+    },
+    {
+      "id": "SYN-012",
+      "title": "Бригада 06 · участок 4",
+      "priority": 3,
+      "departureAt": "2026-12-07T13:00:00Z",
+      "prepMinutes": 60,
+      "items": {
+        "CORD": 7,
+        "ONT": 3,
+        "ADAPTER": 5,
+        "SFP": 1
+      }
+    },
+    {
+      "id": "SYN-013",
+      "title": "Бригада 01 · участок 1",
+      "priority": 1,
+      "departureAt": "2026-12-08T08:00:00Z",
+      "prepMinutes": 30,
+      "items": {
+        "CORD": 4,
+        "ONT": 3,
+        "ADAPTER": 3,
+        "PATCH": 3
+      }
+    },
+    {
+      "id": "SYN-014",
+      "title": "Бригада 02 · участок 2",
+      "priority": 2,
+      "departureAt": "2026-12-08T09:00:00Z",
+      "prepMinutes": 45,
+      "items": {
+        "CORD": 6,
+        "ONT": 4,
+        "ADAPTER": 5,
+        "SPLITTER": 1
+      }
+    },
+    {
+      "id": "SYN-015",
+      "title": "Бригада 03 · участок 3",
+      "priority": 3,
+      "departureAt": "2026-12-08T10:00:00Z",
+      "prepMinutes": 60,
+      "items": {
+        "CORD": 3,
+        "ONT": 4,
+        "ADAPTER": 3,
+        "SFP": 2
+      }
+    },
+    {
+      "id": "SYN-016",
+      "title": "Бригада 04 · участок 4",
+      "priority": 1,
+      "departureAt": "2026-12-08T11:00:00Z",
+      "prepMinutes": 30,
+      "items": {
+        "CORD": 5,
+        "ONT": 4,
+        "ADAPTER": 2,
+        "PATCH": 4
+      }
+    },
+    {
+      "id": "SYN-017",
+      "title": "Бригада 05 · участок 1",
+      "priority": 2,
+      "departureAt": "2026-12-08T12:00:00Z",
+      "prepMinutes": 45,
+      "items": {
+        "CORD": 3,
+        "ONT": 2,
+        "ADAPTER": 2,
+        "SPLITTER": 4
+      }
+    },
+    {
+      "id": "SYN-018",
+      "title": "Бригада 06 · участок 2",
+      "priority": 3,
+      "departureAt": "2026-12-08T13:00:00Z",
+      "prepMinutes": 60,
+      "items": {
+        "CORD": 3,
+        "ONT": 4,
+        "ADAPTER": 3,
+        "SFP": 4
+      }
+    },
+    {
+      "id": "SYN-019",
+      "title": "Бригада 01 · участок 3",
+      "priority": 1,
+      "departureAt": "2026-12-09T08:00:00Z",
+      "prepMinutes": 30,
+      "items": {
+        "CORD": 5,
+        "ONT": 4,
+        "ADAPTER": 4,
+        "PATCH": 4
+      }
+    },
+    {
+      "id": "SYN-020",
+      "title": "Бригада 02 · участок 4",
+      "priority": 2,
+      "departureAt": "2026-12-09T09:00:00Z",
+      "prepMinutes": 45,
+      "items": {
+        "CORD": 6,
+        "ONT": 3,
+        "ADAPTER": 3,
+        "SPLITTER": 4
+      }
+    },
+    {
+      "id": "SYN-021",
+      "title": "Бригада 03 · участок 1",
+      "priority": 3,
+      "departureAt": "2026-12-09T10:00:00Z",
+      "prepMinutes": 60,
+      "items": {
+        "CORD": 7,
+        "ONT": 2,
+        "ADAPTER": 5,
+        "SFP": 2
+      }
+    },
+    {
+      "id": "SYN-022",
+      "title": "Бригада 04 · участок 2",
+      "priority": 1,
+      "departureAt": "2026-12-09T11:00:00Z",
+      "prepMinutes": 30,
+      "items": {
+        "CORD": 7,
+        "ONT": 4,
+        "ADAPTER": 3,
+        "PATCH": 1
+      }
+    },
+    {
+      "id": "SYN-023",
+      "title": "Бригада 05 · участок 3",
+      "priority": 2,
+      "departureAt": "2026-12-09T12:00:00Z",
+      "prepMinutes": 45,
+      "items": {
+        "CORD": 5,
+        "ONT": 3,
+        "ADAPTER": 4,
+        "SPLITTER": 3
+      }
+    },
+    {
+      "id": "SYN-024",
+      "title": "Бригада 06 · участок 4",
+      "priority": 3,
+      "departureAt": "2026-12-09T13:00:00Z",
+      "prepMinutes": 60,
+      "items": {
+        "CORD": 3,
+        "ONT": 3,
+        "ADAPTER": 4,
+        "SFP": 4
+      }
+    },
+    {
+      "id": "SYN-025",
+      "title": "Бригада 01 · участок 1",
+      "priority": 1,
+      "departureAt": "2026-12-10T08:00:00Z",
+      "prepMinutes": 30,
+      "items": {
+        "CORD": 4,
+        "ONT": 3,
+        "ADAPTER": 5,
+        "PATCH": 3
+      }
+    },
+    {
+      "id": "SYN-026",
+      "title": "Бригада 02 · участок 2",
+      "priority": 2,
+      "departureAt": "2026-12-10T09:00:00Z",
+      "prepMinutes": 45,
+      "items": {
+        "CORD": 5,
+        "ONT": 4,
+        "ADAPTER": 5,
+        "SPLITTER": 4
+      }
+    },
+    {
+      "id": "SYN-027",
+      "title": "Бригада 03 · участок 3",
+      "priority": 3,
+      "departureAt": "2026-12-10T10:00:00Z",
+      "prepMinutes": 60,
+      "items": {
+        "CORD": 5,
+        "ONT": 2,
+        "ADAPTER": 3,
+        "SFP": 4
+      }
+    },
+    {
+      "id": "SYN-028",
+      "title": "Бригада 04 · участок 4",
+      "priority": 1,
+      "departureAt": "2026-12-10T11:00:00Z",
+      "prepMinutes": 30,
+      "items": {
+        "CORD": 4,
+        "ONT": 3,
+        "ADAPTER": 2,
+        "PATCH": 3
+      }
+    },
+    {
+      "id": "SYN-029",
+      "title": "Бригада 05 · участок 1",
+      "priority": 2,
+      "departureAt": "2026-12-10T12:00:00Z",
+      "prepMinutes": 45,
+      "items": {
+        "CORD": 6,
+        "ONT": 4,
+        "ADAPTER": 5,
+        "SPLITTER": 4
+      }
+    },
+    {
+      "id": "SYN-030",
+      "title": "Бригада 06 · участок 2",
+      "priority": 3,
+      "departureAt": "2026-12-10T13:00:00Z",
+      "prepMinutes": 60,
+      "items": {
+        "CORD": 4,
+        "ONT": 3,
+        "ADAPTER": 2,
+        "SFP": 2
+      }
+    },
+    {
+      "id": "SYN-031",
+      "title": "Бригада 01 · участок 3",
+      "priority": 1,
+      "departureAt": "2026-12-11T08:00:00Z",
+      "prepMinutes": 30,
+      "items": {
+        "CORD": 7,
+        "ONT": 4,
+        "ADAPTER": 4,
+        "PATCH": 1
+      }
+    },
+    {
+      "id": "SYN-032",
+      "title": "Бригада 02 · участок 4",
+      "priority": 2,
+      "departureAt": "2026-12-11T09:00:00Z",
+      "prepMinutes": 45,
+      "items": {
+        "CORD": 6,
+        "ONT": 2,
+        "ADAPTER": 5,
+        "SPLITTER": 1
+      }
+    },
+    {
+      "id": "SYN-033",
+      "title": "Бригада 03 · участок 1",
+      "priority": 3,
+      "departureAt": "2026-12-11T10:00:00Z",
+      "prepMinutes": 60,
+      "items": {
+        "CORD": 4,
+        "ONT": 3,
+        "ADAPTER": 3,
+        "SFP": 1
+      }
+    },
+    {
+      "id": "SYN-034",
+      "title": "Бригада 04 · участок 2",
+      "priority": 1,
+      "departureAt": "2026-12-11T11:00:00Z",
+      "prepMinutes": 30,
+      "items": {
+        "CORD": 6,
+        "ONT": 3,
+        "ADAPTER": 4,
+        "PATCH": 4
+      }
+    },
+    {
+      "id": "SYN-035",
+      "title": "Бригада 05 · участок 3",
+      "priority": 2,
+      "departureAt": "2026-12-11T12:00:00Z",
+      "prepMinutes": 45,
+      "items": {
+        "CORD": 3,
+        "ONT": 3,
+        "ADAPTER": 5,
+        "SPLITTER": 3
+      }
+    },
+    {
+      "id": "SYN-036",
+      "title": "Бригада 06 · участок 4",
+      "priority": 3,
+      "departureAt": "2026-12-11T13:00:00Z",
+      "prepMinutes": 60,
+      "items": {
+        "CORD": 6,
+        "ONT": 4,
+        "ADAPTER": 2,
+        "SFP": 1
+      }
+    }
+  ]
+}
